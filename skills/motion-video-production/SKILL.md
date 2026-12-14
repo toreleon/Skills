@@ -14,6 +14,8 @@ Start with the change the viewer needs to see. State the opening pose, visible a
 3. Block the action in rough poses. For each contact, mark anticipation, first touching frame, maximum load, release and settling. Pin a planted foot in world coordinates. Solve the hand and prop around a shared point. Show both sides of a loop when threading a cord. Give loose ends time to settle.
 4. Build an animatic with temporary audio. Review it at viewing size with sound off. If the event is unclear, adjust the framing or pose before adding particles, grain, lighting or camera movement.
 
+Review the signed screen displacement during the load. Compare a locked view with a tracking version. If the camera cancels the action, reduce the move. Check both painted contact exits against the moving attachment on every held frame. Inspect the encoded cut before accepting the action.
+
 ## Build and review
 
 Choose a path from [the Codex and Claude Code guide](references/workflows.md). Keep a single timeline in integer frames. Seed procedural variation. For a seekable timeline, confirm that rendering a frame alone matches rendering it in sequence. For a simulation, bake a cache or start from the same reset state.

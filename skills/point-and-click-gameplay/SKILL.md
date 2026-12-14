@@ -17,6 +17,8 @@ Inspect the project's state model, renderer, input handlers and tests first. Pre
 6. Animate from the pickup or slot to the measured attachment point. Reveal the installed asset, adjust occlusion and replace or retire the old target. Respect reduced motion. For pull gestures, show live distance and offer equivalent buttons. Supply readable equivalents for audio cues.
 7. Version the save format. Validate loaded IDs, add defaults for older saves, preserve choices and separate unlocked gallery entries from the current run. Handle inaccessible storage gracefully. Replay a memory without spending items, rewriting progress or triggering rewards.
 
+If input already performed a gesture, enter the film at the matching pose. Give the impact one audio owner. Test a rejected play request, mid-film skip, reload, reduced motion and gallery replay. Compare saved inventory and flags before and after every replay.
+
 ## Verify and deliver
 
 Use [the playtest matrix](references/playtest.md) to run the meaningful paths. Exercise the actual delivered build when possible. Run the repository's checks and add regression tests for every corrected failure. Distinguish state tests, DOM simulations and device observations in the handoff. Include any untested devices and the precise step a reviewer should try.

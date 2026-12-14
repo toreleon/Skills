@@ -29,6 +29,8 @@ Extract decisions such as contour weight, rhythm of blank spaces or how a moving
 5. Reject any route that hides an essential cue, conflicts with the fiction or depends on output the pipeline cannot deliver. Compare surviving routes on emotional fit, distinctiveness and cost to repeat. Document a real tradeoff and name the winner. If none pass, change one cause and retest.
 6. Verify the winner with a second scene and one changed state when practical. Compare anchors, cast shadows, line character and identity. Report visible drift. Do not certify an illustration as a registered layer, exact indexed sprite or production asset from a prompt alone.
 
+For a held item, reference both the actual prop and its room under the intended lighting. Generate a gripping pose with short matching ends if a closed fist fails. Check the thumb web, finger pressure, strand width, cuff margin and contact shadow at the brightest and darkest pose.
+
 ## Hand off
 
 Deliver a concise art bible with references, visual rules, exclusions, palette roles, production prompts, before/after tests and remaining risks. Separate rules shared by the entire game from intentional variations for memories, HUD, icons and marketing. Give the artist a way to reproduce the result on the next asset. For installed prop states, hand the approved base, contact points, occlusion order and exceptions to the scene artist. Keep draft numbers, prompts and test outcomes together.

@@ -1,6 +1,6 @@
 # Skills for game design, art and video
 
-Fifteen independent agent skills for original games and illustrated sequences. Each folder contains its own instructions, examples and supporting files. The examples cover a tidal observatory mystery and an empty ferry landing.
+Sixteen independent agent skills for original games and illustrated sequences. Each folder contains its own instructions, examples and supporting files. The examples cover a tidal observatory mystery and an empty ferry landing.
 
 | Skill | Use it when | Example request |
 | --- | --- | --- |
@@ -8,6 +8,7 @@ Fifteen independent agent skills for original games and illustrated sequences. E
 | [Puzzle progression audit](skills/puzzle-progression-audit/SKILL.md) | Checking event triggers, inventory consumption and unwinnable states | `$puzzle-progression-audit Can I still finish if I repair the shutter first?` |
 | [Game art direction](skills/game-art-direction/SKILL.md) | Choosing a visual language or diagnosing generic generated artwork | `$game-art-direction Test three visual treatments for a silent river crossing.` |
 | [Character reference design](skills/character-reference-design/SKILL.md) | Keeping a recurring character recognizable in new views and outfits | `$character-reference-design Make a turnaround and check the keeper’s elbow patch.` |
+| [Film direction](skills/film-direction/SKILL.md) | Directing a reveal or repairing contact and camera timing | `$film-direction Keep the decision open until the player reaches for the offered hand.` |
 | [Game and video continuity](skills/game-video-continuity/SKILL.md) | Matching locations, shot boundaries and branching prop changes | `$game-video-continuity Track one ticket from the book into the keeper’s hand.` |
 | [Scene asset design](skills/scene-asset-design/SKILL.md) | Planning interactive artwork or fixing objects that look pasted on | `$scene-asset-design Specify the cable, winch and lift before and after attachment.` |
 | [Point-and-click gameplay](skills/point-and-click-gameplay/SKILL.md) | Building or debugging clicks, touch, dragging, persistence and replay | `$point-and-click-gameplay Implement the winch interaction for mouse, touch and keyboard.` |
@@ -64,6 +65,7 @@ From the repository root, with Python 3.10+ and Node.js 18+ installed, run the f
 ```sh
 python3 skills/puzzle-progression-audit/scripts/check.py skills/puzzle-progression-audit/references/tide.json
 python3 skills/scene-asset-design/scripts/overlay.py skills/scene-asset-design/references/shutter.json /tmp/shutter.svg
+python3 skills/film-direction/scripts/check_take.py skills/film-direction/references/take.json
 python3 skills/game-video-continuity/scripts/check_sequence.py skills/game-video-continuity/references/sequence.json --brief lift
 python3 -m unittest discover -s tests
 node --test tests/gameplay.test.mjs

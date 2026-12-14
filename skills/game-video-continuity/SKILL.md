@@ -23,6 +23,8 @@ A location can remain the same when the lens changes. A character can change pos
 - For video, give each beat a start pose, movement, contact, release and settle where relevant. Stage a clear trajectory with plausible weight and occlusion. Use keyframes only when supported. Keep source identities available even if using the previous accepted take as a starting frame.
 - Record what was actually generated, model and settings when known, source IDs, take IDs and review outcome. Keep assets private unless sharing is authorized.
 
+Check both visible ends of a held prop in the final camera. Record per-frame offsets, layer order, silhouette, wet highlights and contact shadows. Compare incoming and outgoing shots at normal speed. Reject a hidden handoff that reappears on the other side of a finger or a knot.
+
 ## Check and repair
 
 Compare the actual last frame with the next first frame. Inspect the middle of every turn or transfer. Play the full clip at speed for pacing and sound when available. Record timecodes or frame numbers for defects, not just a general judgment. A still, contact sheet or valid JSON cannot establish motion quality.

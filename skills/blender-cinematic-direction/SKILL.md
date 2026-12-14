@@ -18,6 +18,8 @@ Record the viewer's location, what they must see and when control returns. Start
 
 Use a perspective lens for depth cues or an orthographic view to match a flat plate. Preserve eyelines and action direction across cuts. Bind cameras to named timeline markers for shot changes. Keep the camera still across a precise contact unless a move improves its readability. Check the focus plane at the working distance. Use motion blur only after approval of silhouettes.
 
+Write the viewer's discovery for each cut. Test two shot orders at the intended eye height. Compare projected grip displacement with the camera fixed and animated. Review deformed fingers and contact shadows on the rendered surface. An origin inside the safe area cannot establish a convincing grip.
+
 ## Evaluate the active camera
 
 [framing.py](scripts/framing.py) prints projected coordinates at named origins. Run in this skill's directory.
