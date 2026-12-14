@@ -1,13 +1,23 @@
-# Skills for point-and-click adventures
+# Skills for game design, art and video
 
-Four independent agent skills for designing and building original story-driven puzzle games. Each folder contains its own instructions, examples and supporting files. The examples follow **The Last Tide**, a short mystery set in a tidal observatory.
+Seven independent agent skills for original games and illustrated sequences. Each folder contains its own instructions, examples and supporting files. The examples cover a tidal observatory mystery and an empty ferry landing.
 
 | Skill | Use it when | Example request |
 | --- | --- | --- |
 | [Narrative puzzle design](skills/narrative-puzzle-design/SKILL.md) | Planning a chapter, clues, dialogue and endings | `$narrative-puzzle-design Turn a missing weather report into a two-room mystery.` |
 | [Puzzle progression audit](skills/puzzle-progression-audit/SKILL.md) | Checking event triggers, inventory consumption and unwinnable states | `$puzzle-progression-audit Can I still finish if I repair the shutter first?` |
+| [Game art direction](skills/game-art-direction/SKILL.md) | Choosing a visual language or diagnosing generic generated artwork | `$game-art-direction Test three visual treatments for a silent river crossing.` |
+| [Character reference design](skills/character-reference-design/SKILL.md) | Keeping a recurring character recognizable in new views and outfits | `$character-reference-design Make a turnaround and check the keeper’s elbow patch.` |
+| [Game and video continuity](skills/game-video-continuity/SKILL.md) | Matching locations, shot boundaries and branching prop changes | `$game-video-continuity Track one ticket from the book into the keeper’s hand.` |
 | [Scene asset design](skills/scene-asset-design/SKILL.md) | Planning interactive artwork or fixing objects that look pasted on | `$scene-asset-design Specify the cable, winch and lift before and after attachment.` |
 | [Point-and-click gameplay](skills/point-and-click-gameplay/SKILL.md) | Building or debugging clicks, touch, dragging, persistence and replay | `$point-and-click-gameplay Implement the winch interaction for mouse, touch and keyboard.` |
+
+## Art and continuity workflow
+
+1. Pick the player action and compare candidate treatments with [12 visual directions](skills/game-art-direction/references/directions.md). Inspect the [game and craft research](skills/game-art-direction/references/research.md) behind the examples.
+2. Define a [cast card](skills/character-reference-design/references/cast-card.md), a clean location plate and one authority for each trait. See [11 public skills compared](skills/character-reference-design/references/public-workflows.md) for the tradeoffs.
+3. Separate permanent landmarks from the current puzzle state. Use the [shot worksheet](skills/game-video-continuity/references/shot-workflow.md) to plan cuts and the [scene sheet](skills/scene-asset-design/references/shot-sheet.md) for fixed-camera interactions.
+4. Inspect candidate images with the [offline comparison tool](skills/game-art-direction/references/brief.md). Check the state manifest before rendering, then verify actual frames, movement and sound separately.
 
 ## Install in Codex
 
@@ -34,8 +44,9 @@ From the repository root, with Python 3.10+ and Node.js 18+ installed, run the f
 ```sh
 python3 skills/puzzle-progression-audit/scripts/check.py skills/puzzle-progression-audit/references/tide.json
 python3 skills/scene-asset-design/scripts/overlay.py skills/scene-asset-design/references/shutter.json /tmp/shutter.svg
+python3 skills/game-video-continuity/scripts/check_sequence.py skills/game-video-continuity/references/sequence.json --brief lift
 python3 -m unittest discover -s tests
 node --test tests/gameplay.test.mjs
 ```
 
-The first command prints a shortest path to each ending and checks for reachable traps. The second produces a labeled SVG you can place over the matching scene. Unit tests cover the model, artwork geometry and browser-independent gameplay helpers. Verify rendered artwork, actual input and audio separately on the target device.
+The first command prints a shortest path to each ending and checks for reachable traps. The second produces a labeled SVG you can place over the matching scene. The third checks all branches of a shot plan and prints one shot brief. Unit tests cover both models, artwork geometry, comparison packaging and browser-independent gameplay helpers. Verify rendered artwork, actual input and audio separately on the target device.

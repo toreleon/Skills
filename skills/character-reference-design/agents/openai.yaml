@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Reference Design"
+  short_description: "Design and verify recurring characters across views"
+  default_prompt: "Use $character-reference-design to build a reusable reference sheet and test this character across poses, costumes and shots."

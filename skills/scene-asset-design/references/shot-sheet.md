@@ -4,9 +4,9 @@ Use one sheet per camera position. The coordinates in the companion JSON describ
 
 ## Art direction
 
-- **Frame** — 1600 × 900, front view of an observatory shutter. An amber lamp lights the lintel from the right. Blue skylight comes from behind.
+- **Frame** — 1600 × 900, front view of an observatory shutter. A shaded lamp on the right catches the rim. The far glass stays nearly blank.
 - **Registration** — Keep the two upper mounting bolts and the window jamb fixed across changes.
-- **Material** — Oxidized brass, wet dark wood, waxed red cord. Match reflected light, line weight and grain across the room, close-up and inventory view.
+- **Material** — Oxidized brass, wet dark wood, waxed red cord. Treat the brass as a single dark contour with a short worn highlight. Interrupt the wood grain only where the cord rubs. Keep the same notch in the rim across the room, close-up and inventory view.
 - **Reading order** — A red fiber catches the eye at the exposed ring. The second brightest detail is the cord under the counter.
 
 | State | Visible change | Interaction | Art handoff |
