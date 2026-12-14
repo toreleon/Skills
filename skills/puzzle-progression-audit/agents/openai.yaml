@@ -1,0 +1,4 @@
+interface:
+  display_name: "Puzzle Progression Audit"
+  short_description: "Find missing prerequisites and unwinnable game states"
+  default_prompt: "Use $puzzle-progression-audit to check this chapter for impossible endings and item-related traps."

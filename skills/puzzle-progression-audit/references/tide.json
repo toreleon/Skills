@@ -1,0 +1,14 @@
+{
+  "initial": [],
+  "endings": ["signed", "anonymous"],
+  "exclusive": [["cord", "open"], ["strip", "fitted"]],
+  "actions": [
+    {"id": "take-cord", "forbids": ["cord", "open"], "add": ["cord"]},
+    {"id": "thread", "remove": ["cord"], "add": ["open"]},
+    {"id": "take-strip", "forbids": ["strip", "fitted"], "add": ["strip"]},
+    {"id": "align", "remove": ["strip"], "add": ["fitted"]},
+    {"id": "read", "requires": ["open", "fitted"], "add": ["warned"]},
+    {"id": "sign", "requires": ["warned"], "add": ["signed"]},
+    {"id": "protect", "requires": ["warned"], "add": ["anonymous"]}
+  ]
+}

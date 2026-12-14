@@ -1,0 +1,4 @@
+interface:
+  display_name: "Narrative Puzzle Design"
+  short_description: "Plan story clues, puzzle logic and memorable endings"
+  default_prompt: "Use $narrative-puzzle-design to design an original mystery chapter with fair clues and branching endings."

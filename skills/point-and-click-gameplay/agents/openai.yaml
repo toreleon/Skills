@@ -1,0 +1,4 @@
+interface:
+  display_name: "Point-and-Click Gameplay"
+  short_description: "Build reliable inventory, gestures, saves and replay"
+  default_prompt: "Use $point-and-click-gameplay to implement and test the inventory interactions in this game."
