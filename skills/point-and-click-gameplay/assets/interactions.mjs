@@ -37,3 +37,21 @@ export function pull(dy, threshold, deadZone = 9) {
   if (dy <= deadZone) return 'cancel'
   return dy >= threshold ? 'long' : 'short'
 }
+
+// Optional Web Animations API accents on a dedicated overlay or inventory slot.
+// Render and save the accepted state first. No completion callback changes gameplay.
+export function playCue(element, kind, reduced = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+  if (reduced || !element?.animate) return null
+  switch (kind) {
+    case 'reveal':
+      return element.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' })
+    case 'reject':
+      return element.animate({ translate: ['0', '-3px', '3px', '0'] }, { duration: 160 })
+    case 'sway':
+      // Set transform-origin on the layer to the attachment in its local coordinates.
+      return element.animate({ rotate: ['0deg', '2deg', '-1deg', '0.4deg', '0deg'] },
+        { duration: 420, easing: 'ease-in-out' })
+    default:
+      throw new RangeError('Unknown interaction cue')
+  }
+}

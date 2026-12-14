@@ -1,4 +1,0 @@
-interface:
-  display_name: "Blender Cinematic Direction"
-  short_description: "Plan readable camera moves and check projected anchors"
-  default_prompt: "Use $blender-cinematic-direction to frame a bell strike and check the grip at the cut."

@@ -13,7 +13,7 @@ For each run record build, viewport, input device, initial save, ordered actions
 | Duplication | Double tap, release a drag and immediately tap again | Single cost and reward. Fresh tap works |
 | Branch order | Repair then fit, fit then repair | Both produce the same projection |
 | Gesture | Cancel, short pull, threshold and long pull | Clear feedback, repeatable boundaries and button equivalents |
-| Interruption | Reload during pickup, installation and cutscene | Coherent state, reachable next step and no permanent busy flag |
+| Interruption | Reload during pickup, installation and dialogue | Coherent state, reachable next step and no permanent busy flag |
 | Persistence | Load a prior version and try storage disabled | Known progress survives migration. Session-only mode is explained |
 | Endings | Finish each path, replay memories, reset and resume | Correct ending, unchanged replay state, deliberate reset behavior |
 | Accessibility | Use keyboard only, mute audio and enable reduced motion | Visible focus, readable cues and no mandatory animation timing |
@@ -24,4 +24,28 @@ For each run record build, viewport, input device, initial save, ordered actions
 
 `install` takes a JSON-compatible state with unique item IDs in `bag`, a `room` string and an object of Boolean `facts`. It returns the unchanged object on rejection. Rules name the item, room, target, permanent completion flag and optional required facts or reward. Inventory with stack counts needs a different rule.
 
-`pull` classifies downward distance in CSS pixels. Use identical thresholds in previews and commits. These helpers do not draw the scene, attach listeners or write storage.
+`pull` classifies downward distance in CSS pixels. Use identical thresholds in previews and commits. The caller owns input, rendering and storage.
+
+
+## Short feedback example
+
+Use an isolated layer for the installed artwork. A 160 ms slot nudge, 260 ms reveal or 420 ms sway is a starting point. Set the sway pivot on the fixed attachment. Skip the effect when reduced motion is enabled. On navigation, cancel any active animation and redraw from saved state.
+
+```js
+import { install, playCue } from './assets/interactions.mjs'
+
+const rule = { room: 'lens', item: 'cord', target: 'eyelet', done: 'open' }
+function useItem(item, target) {
+  const next = install(state, item, target, rule)
+  if (next === state) {
+    playCue(selectedSlot(), 'reject')
+    return
+  }
+  state = next
+  saveOrKeepInSession(state)
+  render(state)
+  playCue(document.querySelector('#raised-shutter'), 'reveal')
+}
+```
+
+The game supplies the state, slot lookup, storage and render functions. Try the same use twice, then reload with motion disabled. Expect the raised shutter and an empty cord slot on both visits.

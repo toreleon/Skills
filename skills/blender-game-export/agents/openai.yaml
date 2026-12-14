@@ -1,4 +1,0 @@
-interface:
-  display_name: "Blender Game Export"
-  short_description: "Export animated GLB assets and verify runtime behavior"
-  default_prompt: "Use $blender-game-export to export one prop collection and validate its hinge in the target engine."

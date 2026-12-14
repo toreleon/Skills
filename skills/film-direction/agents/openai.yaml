@@ -1,4 +1,0 @@
-interface:
-  display_name: "Film Direction"
-  short_description: "Stage emotional shots and check action across edits"
-  default_prompt: "Use $film-direction to plan the reveal, compare camera angles, and audit the contact, lighting and pace of a scene."

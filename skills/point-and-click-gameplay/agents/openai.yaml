@@ -1,4 +1,4 @@
 interface:
-  display_name: "Point-and-Click Gameplay"
-  short_description: "Build reliable inventory, gestures, saves and replay"
-  default_prompt: "Use $point-and-click-gameplay to implement and test the inventory interactions in this game."
+  display_name: "2D Point-and-Click Gameplay"
+  short_description: "Build touch puzzles, short effects and reliable saves"
+  default_prompt: "Use $point-and-click-gameplay to build an inspectable 2D room with inventory use, brief feedback and tap-through dialogue."

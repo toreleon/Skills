@@ -1,4 +1,0 @@
-interface:
-  display_name: "Blender Interaction Animation"
-  short_description: "Align hands, mechanical stops, release and sound cues"
-  default_prompt: "Use $blender-interaction-animation to stage one bell strike with a fixed hinge and damped return."

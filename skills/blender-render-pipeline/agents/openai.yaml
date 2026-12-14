@@ -1,4 +1,0 @@
-interface:
-  display_name: "Blender Render Pipeline"
-  short_description: "Render recoverable frames and verify a video with audio"
-  default_prompt: "Use $blender-render-pipeline to export a shot to PNG frames and a verified H.264 review file."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Game and Video Continuity"
-  short_description: "Track sets, cast and prop states through shots and branches"
-  default_prompt: "Use $game-video-continuity to plan shot references, audit scene transitions and check character and prop continuity."

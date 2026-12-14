@@ -1,4 +1,0 @@
-interface:
-  display_name: "Blender Environment Design"
-  short_description: "Keep sets and attachment points stable across game states"
-  default_prompt: "Use $blender-environment-design to build a reusable landing with fixed mounts and a movable ferry."

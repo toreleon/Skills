@@ -1,4 +1,4 @@
 interface:
-  display_name: "Scene Asset Design"
-  short_description: "Align painted prop states, anchors and touch targets"
-  default_prompt: "Use $scene-asset-design to plan registered artwork and interaction zones for this scene."
+  display_name: "Illustrated Scene and Character Design"
+  short_description: "Match 2D poses, prop states, anchors and touch targets"
+  default_prompt: "Use $scene-asset-design to plan one painted room, its changed props, close-ups and essential character poses."

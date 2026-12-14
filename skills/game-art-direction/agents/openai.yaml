@@ -1,4 +1,0 @@
-interface:
-  display_name: "Game Art Direction"
-  short_description: "Choose and test an original visual style for a game"
-  default_prompt: "Use $game-art-direction to compare art directions for this game's hardest playable scene and turn the strongest one into a production brief."

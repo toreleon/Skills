@@ -1,28 +1,24 @@
-# Shot sheet
+# Scene sheet for The Last Tide
 
-Use one sheet per camera position. The coordinates in the companion JSON describe an illustrative shutter. Measure new art independently.
+Use one sheet per room. The [example polygons](shutter.json) are percentages of a 1600 × 900 painting. Measure new artwork independently.
 
-## Art direction
+## Master painting
 
-- **Frame** — 1600 × 900, front view of an observatory shutter. A shaded lamp on the right catches the rim. The far glass stays nearly blank.
-- **Registration** — Keep the two upper mounting bolts and the window jamb fixed across changes.
-- **Material** — Oxidized brass, wet dark wood, waxed red cord. Treat the brass as a single dark contour with a short worn highlight. Interrupt the wood grain only where the cord rubs. Keep the same notch in the rim across the room, close-up and inventory view.
-- **Reading order** — A red fiber catches the eye at the exposed ring. The second brightest detail is the cord under the counter.
+An observatory at low tide. A shaded lamp on the right picks out a short highlight on oxidized brass. A red fiber catches in the shutter eyelet. Matching waxed cord lies under the counter. Keep the two mounting bolts and window jamb fixed. Let a worn patch in the wood show where the cord once rubbed.
 
-| State | Visible change | Interaction | Art handoff |
-| --- | --- | --- | --- |
-| Loose | Coil under counter, bare ring | Pick up coil | Clean counter patch and coil cutout |
-| Carried | Coil absent, ring still empty | Drag or select cord and touch ring | Empty counter, small inventory icon, transient moving coil |
-| Attaching | Cord tip passes behind the far lip | Hold duplicate input until settled | Ring front lip on top, cord middle, ring back and wall behind |
-| Installed | Knot under load, taut strand, raised shutter | Inspect incoming light | Registered painted variant including light stripe on table |
-| Wrong object | No physical change | Return object and preserve inventory | Reuse existing state |
+| State | Paint and input |
+| --- | --- |
+| Loose | Bare ring, coil under counter. The coil target awards one cord. |
+| Carried | Empty counter, cord icon in the tray. Inspect the ring or use the cord there. |
+| Installed | Reveal the cord behind the near rim, a compressed knot and a narrow shadow on the wood. Replace the empty ring target with inspection of the light. |
+| Strip fitted first | The strip sits between the brass jaws. The chart stays dark. |
+| Both installed | Light crosses the strip and exposes the initials. The projection becomes readable. |
+| Wrong item | Keep the room unchanged. A brief rejection cue belongs on the selected slot. |
 
-## Brief for a registered edit
+## Character and dialogue
 
-> Use the supplied master at its exact dimensions. Preserve both mounting bolts, the jamb, camera, weather and surrounding textures. Change only the shutter assembly and the light it casts. Thread the red cord through the opening, behind the near brass lip. Compress the knot under tension. Keep its tail vertical and place a thin shadow on the wood to its left. Raise the shutter and paint the light stripe on the table. Deliver a clean frame with no interface or lettering.
+The keeper has a long jaw, a silver braid and a patched left cuff. Light her from the lamp side. Reuse one listening pose across lines. Cut to the second pose when she offers the record. Keep the hand open until the player decides. Check which sleeve bears the patch and whether the paper hides the fingertips consistently.
 
-## Contact check
+## Review
 
-For a hanging bell, the drag destination is the ring under the clapper. The installed rope passes through that ring. The rope's reachable loop becomes a new pull target. When it moves, keep the attachment fixed. For a clipped paper slip, the brass jaws hide the edge and cast a narrow shadow on the paper. For a chest, the open lid changes the silhouette, depth and reachable contents. Record these changes separately from the pickup icon.
-
-If a regenerated frame shifts an unrelated landmark, extract only the changed region or request a corrected edit. A wide translucent patch can leave duplicate edges. Inspect against light and dark backgrounds.
+Compare both variants over the master. Check the rim, shadow, knot and two fixed landmarks. Repeat at phone size with the dialogue panel open. If a new layer changes an unrelated edge, correct that region before adding motion.

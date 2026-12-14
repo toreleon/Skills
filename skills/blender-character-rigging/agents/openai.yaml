@@ -1,4 +1,0 @@
-interface:
-  display_name: "Blender Character Rigging"
-  short_description: "Build reach controls and verify evaluated wrist positions"
-  default_prompt: "Use $blender-character-rigging to rig a sleeve and keep the wrist attached to a moving grip."
