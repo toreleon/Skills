@@ -1,6 +1,6 @@
 # Skills for game design, art and video
 
-Seven independent agent skills for original games and illustrated sequences. Each folder contains its own instructions, examples and supporting files. The examples cover a tidal observatory mystery and an empty ferry landing.
+Eight independent agent skills for original games and illustrated sequences. Each folder contains its own instructions, examples and supporting files. The examples cover a tidal observatory mystery and an empty ferry landing.
 
 | Skill | Use it when | Example request |
 | --- | --- | --- |
@@ -11,6 +11,10 @@ Seven independent agent skills for original games and illustrated sequences. Eac
 | [Game and video continuity](skills/game-video-continuity/SKILL.md) | Matching locations, shot boundaries and branching prop changes | `$game-video-continuity Track one ticket from the book into the keeper’s hand.` |
 | [Scene asset design](skills/scene-asset-design/SKILL.md) | Planning interactive artwork or fixing objects that look pasted on | `$scene-asset-design Specify the cable, winch and lift before and after attachment.` |
 | [Point-and-click gameplay](skills/point-and-click-gameplay/SKILL.md) | Building or debugging clicks, touch, dragging, persistence and replay | `$point-and-click-gameplay Implement the winch interaction for mouse, touch and keyboard.` |
+
+## Motion video
+
+Use [Motion video production](skills/motion-video-production/SKILL.md) to block an action, check contact frames and sync audio. The [Codex and Claude Code guide](skills/motion-video-production/references/workflows.md) compares Remotion, HyperFrames, custom animation and generated inserts. Its optional video checker requires FFmpeg and FFprobe.
 
 ## Art and continuity workflow
 

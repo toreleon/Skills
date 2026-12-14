@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Video Production"
+  short_description: "Stage character motion, sync sound and check rendered shots"
+  default_prompt: "Use $motion-video-production to stage an original cutscene, render its key poses, synchronize the effects and inspect the output."
