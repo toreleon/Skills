@@ -1,6 +1,6 @@
 # Skills for game design, art and video
 
-Eight independent agent skills for original games and illustrated sequences. Each folder contains its own instructions, examples and supporting files. The examples cover a tidal observatory mystery and an empty ferry landing.
+Fifteen independent agent skills for original games and illustrated sequences. Each folder contains its own instructions, examples and supporting files. The examples cover a tidal observatory mystery and an empty ferry landing.
 
 | Skill | Use it when | Example request |
 | --- | --- | --- |
@@ -11,6 +11,22 @@ Eight independent agent skills for original games and illustrated sequences. Eac
 | [Game and video continuity](skills/game-video-continuity/SKILL.md) | Matching locations, shot boundaries and branching prop changes | `$game-video-continuity Track one ticket from the book into the keeper’s hand.` |
 | [Scene asset design](skills/scene-asset-design/SKILL.md) | Planning interactive artwork or fixing objects that look pasted on | `$scene-asset-design Specify the cable, winch and lift before and after attachment.` |
 | [Point-and-click gameplay](skills/point-and-click-gameplay/SKILL.md) | Building or debugging clicks, touch, dragging, persistence and replay | `$point-and-click-gameplay Implement the winch interaction for mouse, touch and keyboard.` |
+
+## Blender for video and games
+
+Read the [official resource review](docs/blender-sources.md) for the publisher-maintained skills and Blender project references. The following seven skills are maintained in this repository. Run the [ferry bell example](examples/ferry-bell/README.md) for an editable scene, a synchronized video and an animated GLB with a Godot test.
+
+| Skill | Example request |
+| --- | --- |
+| [Art direction](skills/blender-art-direction/SKILL.md) | `$blender-art-direction Match the patina and silhouette of this bell.` |
+| [Environment design](skills/blender-environment-design/SKILL.md) | `$blender-environment-design Keep the mount fixed across three states.` |
+| [Character rigging](skills/blender-character-rigging/SKILL.md) | `$blender-character-rigging Check the sleeve and wrist through a pull.` |
+| [Interaction animation](skills/blender-interaction-animation/SKILL.md) | `$blender-interaction-animation Align one strike with its audio cue.` |
+| [Cinematic direction](skills/blender-cinematic-direction/SKILL.md) | `$blender-cinematic-direction Frame the grip without losing the hinge.` |
+| [Render pipeline](skills/blender-render-pipeline/SKILL.md) | `$blender-render-pipeline Render a recoverable PNG sequence and MP4.` |
+| [Game export](skills/blender-game-export/SKILL.md) | `$blender-game-export Export the prop and check the clip in the engine.` |
+
+For Claude Code, copy a complete skill directory into the project's `.claude/skills/` and invoke it with a slash, for example `/blender-game-export`. Run the integrated example from the full checkout. Each skill's local helper can also be used independently.
 
 ## Motion video
 
@@ -43,7 +59,7 @@ Start a new session and invoke a skill by its name. The workflows can run indepe
 
 ## Try the examples
 
-From the repository root, with Python 3.10+ and Node.js 18+ installed, run the following commands. The scripts use only standard libraries.
+From the repository root, with Python 3.10+ and Node.js 18+ installed, run the following commands. The following tests and examples use only standard libraries. The Blender example has separate runtime requirements.
 
 ```sh
 python3 skills/puzzle-progression-audit/scripts/check.py skills/puzzle-progression-audit/references/tide.json

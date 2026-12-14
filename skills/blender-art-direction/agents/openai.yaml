@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Art Direction"
+  short_description: "Match palette, light and surface detail between shots"
+  default_prompt: "Use $blender-art-direction to match a bronze bell and a red thread to a moonlit pier."
